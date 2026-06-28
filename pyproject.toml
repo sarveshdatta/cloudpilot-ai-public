@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud-pilot-ai"
+version = "0.1.0"
+description = "An AI-powered AWS Solutions Architect and Cloud Consultant tool"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0,<3.0",
+    "boto3>=1.28,<2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0,<9.0",
+    "hypothesis>=6.0,<7.0",
+    "python-dotenv>=1.0,<2.0",
+]
+ui = [
+    "streamlit>=1.30,<2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["cloud_pilot_ai*"]

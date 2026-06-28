@@ -1,0 +1,8 @@
+# Terraform state and artifacts
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+.build/
