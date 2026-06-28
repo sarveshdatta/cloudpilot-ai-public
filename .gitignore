@@ -1,0 +1,33 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Build
+*.egg-info/
+build/
+dist/
+
+# Testing
+.pytest_cache/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate*
+terraform.tfstate.backup
+
+# IDE
+.vscode/
+
+# Kiro
+.kiro/
+EOF
